@@ -2,7 +2,7 @@
 
 A 100% client-side AI web application that summarizes documents and analyzes sentiment directly inside the browser—with zero backend servers, zero API keys, and complete data privacy.
 
-**Live Demo:** [Add your `.netlify.app` link here]
+**Live Demo:** https://ai-pdf-summarizer-pro.netlify.app/
 
 ## Key Features
 - **100% Local AI Inference:** Runs 8-bit quantized ONNX models (`distilbart-cnn-6-6` & `distilbert-sst-2`) in the browser via WebAssembly/WebGPU using `@huggingface/transformers`.
